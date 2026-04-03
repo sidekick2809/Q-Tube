@@ -21,6 +21,7 @@ import java.util.function.Consumer
 import org.schabi.newpipe.MainActivity.DEBUG
 import org.schabi.newpipe.NewPipeDatabase
 import org.schabi.newpipe.R
+import org.schabi.newpipe.database.feed.model.FeedGroupEntity
 import org.schabi.newpipe.database.history.model.StreamHistoryEntry
 import org.schabi.newpipe.database.playlist.PlaylistLocalItem
 import org.schabi.newpipe.database.playlist.PlaylistStreamEntry
@@ -33,6 +34,7 @@ import org.schabi.newpipe.extractor.playlist.PlaylistInfoItem
 import org.schabi.newpipe.extractor.search.SearchInfo
 import org.schabi.newpipe.extractor.stream.StreamInfoItem
 import org.schabi.newpipe.local.bookmark.MergedPlaylistManager
+import org.schabi.newpipe.local.feed.FeedDatabaseManager
 import org.schabi.newpipe.local.playlist.LocalPlaylistManager
 import org.schabi.newpipe.local.playlist.RemotePlaylistManager
 import org.schabi.newpipe.util.ExtractorHelper
@@ -52,6 +54,7 @@ class MediaBrowserImpl(
 ) {
     private val packageValidator = PackageValidator(context)
     private val database = NewPipeDatabase.getInstance(context)
+    private val feedDatabaseManager = FeedDatabaseManager(context)
     private var disposables = CompositeDisposable()
 
     init {
@@ -126,6 +129,11 @@ class MediaBrowserImpl(
                 return Single.just(
                     listOf(
                         createRootMediaItem(
+                            ID_FEED,
+                            context.resources.getString(R.string.fragment_feed_title),
+                            R.drawable.ic_subscriptions
+                        ),
+                        createRootMediaItem(
                             ID_BOOKMARKS,
                             context.resources.getString(R.string.tab_bookmarks_short),
                             R.drawable.ic_bookmark_white
@@ -140,6 +148,14 @@ class MediaBrowserImpl(
             }
 
             when (path.removeAt(0)) {
+                ID_FEED -> {
+                    if (path.isEmpty()) {
+                        return populateFeed()
+                    }
+                    Log.w(TAG, "Unknown feed URI: $parentId")
+                    throw parseError(parentId)
+                }
+
                 ID_BOOKMARKS -> {
                     if (path.isEmpty()) {
                         return populateBookmarks()
@@ -321,6 +337,52 @@ class MediaBrowserImpl(
         return history.map { items ->
             items.map { this.createHistoryMediaItem(it) }
         }
+    }
+
+    private fun populateFeed(): Single<List<MediaBrowserCompat.MediaItem>> {
+        return feedDatabaseManager.getStreams(
+            FeedGroupEntity.GROUP_ALL_ID,
+            false, // includePlayedStreams
+            false, // includePartiallyPlayedStreams
+            false // includeFutureStreams - false to exclude upcoming/coming soon content
+        ).toSingle().map { streamWithStateList ->
+            streamWithStateList.map { streamWithState ->
+                createStreamMediaItem(
+                    streamWithState.stream.uid,
+                    streamWithState.stream.title,
+                    streamWithState.stream.uploader,
+                    streamWithState.stream.thumbnailUrl,
+                    streamWithState.stream.url,
+                    streamWithState.stream.serviceId
+                )
+            }
+        }
+    }
+
+    private fun createStreamMediaItem(
+        streamId: Long,
+        title: String,
+        uploader: String,
+        thumbnailUrl: String?,
+        url: String,
+        serviceId: Int
+    ): MediaBrowserCompat.MediaItem {
+        val builder = MediaDescriptionCompat.Builder()
+        val mediaId = buildMediaId()
+            .appendPath(ID_FEED)
+            .appendPath(ID_STREAM)
+            .appendPath(serviceId.toString())
+            .appendQueryParameter(ID_URL, url)
+            .build().toString()
+        builder.setMediaId(mediaId)
+            .setTitle(title)
+            .setSubtitle(uploader)
+            .setIconUri(imageUriOrNullIfDisabled(thumbnailUrl))
+
+        return MediaBrowserCompat.MediaItem(
+            builder.build(),
+            MediaBrowserCompat.MediaItem.FLAG_PLAYABLE
+        )
     }
 
     private fun createHistoryMediaItem(streamHistoryEntry: StreamHistoryEntry): MediaBrowserCompat.MediaItem {

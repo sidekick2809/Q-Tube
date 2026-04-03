@@ -19,6 +19,7 @@ import java.util.function.Consumer
 import org.schabi.newpipe.MainActivity
 import org.schabi.newpipe.NewPipeDatabase
 import org.schabi.newpipe.R
+import org.schabi.newpipe.database.stream.dao.StreamDAO
 import org.schabi.newpipe.error.ErrorInfo
 import org.schabi.newpipe.extractor.InfoItem.InfoType
 import org.schabi.newpipe.extractor.exceptions.ContentNotAvailableException
@@ -155,6 +156,12 @@ class MediaBrowserPlaybackPreparer(
 
                 ID_HISTORY -> extractPlayQueueFromHistoryMediaId(mediaId, path)
 
+                ID_FEED -> extractPlayQueueFromInfoItemMediaId(
+                    mediaId,
+                    path,
+                    mediaIdUri.getQueryParameter(ID_URL) ?: throw parseError(mediaId)
+                )
+
                 ID_INFO_ITEM -> extractPlayQueueFromInfoItemMediaId(
                     mediaId,
                     path,
@@ -224,6 +231,32 @@ class MediaBrowserPlaybackPreparer(
                     .map { it.toStreamInfoItem() }
                 SinglePlayQueue(infoItems, 0)
             }
+    }
+
+    @Throws(ContentNotAvailableException::class)
+    private fun extractPlayQueueFromSubscriptionsMediaId(
+        mediaId: String,
+        path: List<String>,
+        url: String?
+    ): Single<PlayQueue> {
+        // For subscriptions, when clicking on a channel, we get the channel info
+        // and create a channel tab play queue to play the channel's streams
+        if (path.size != 1 || url == null) {
+            throw parseError(mediaId)
+        }
+
+        val serviceId = path[0].toInt()
+        // Build the videos tab URL by appending /videos to the channel URL
+        val videosTabUrl = url.trimEnd('/') + "/videos"
+        val contentFilters: List<String> = listOf("videos")
+        val listLinkHandler = ListLinkHandler(
+            videosTabUrl, // url
+            videosTabUrl, // originalUrl
+            "", // id
+            contentFilters, // contentFilters
+            null // sortFilter
+        )
+        return Single.just(ChannelTabPlayQueue(serviceId, listLinkHandler))
     }
 
     @Throws(ContentNotAvailableException::class)

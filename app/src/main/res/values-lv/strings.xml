@@ -52,15 +52,15 @@
     <string name="action_history">Vēsture</string>
     <string name="title_activity_history">Vēsture</string>
     <string name="read_full_license">Izlasīt licenci</string>
-    <string name="app_license">Tubular ir bezmaksas programmatūra: jūs varat izmantot, izpētīt, dalīties un uzlabot to jebkurā brīdī. Tieši jūs varat kopīgot un/ vai modificēt to saskaņā ar GNU Vispārējās Publiskās Licences noteikumiem, ko publicējusi Brīvās Programmatūras Fonds, vai nu 3. licences versija, vai (pēc jūsu izvēles) jebkura vēlāka versija.</string>
-    <string name="app_license_title">Tubular Licence</string>
+    <string name="app_license">Q-Tube ir bezmaksas programmatūra: jūs varat izmantot, izpētīt, dalīties un uzlabot to jebkurā brīdī. Tieši jūs varat kopīgot un/ vai modificēt to saskaņā ar GNU Vispārējās Publiskās Licences noteikumiem, ko publicējusi Brīvās Programmatūras Fonds, vai nu 3. licences versija, vai (pēc jūsu izvēles) jebkura vēlāka versija.</string>
+    <string name="app_license_title">Q-Tube Licence</string>
     <string name="read_privacy_policy">Izslasīt privātuma politiku</string>
     <string name="privacy_policy_encouragement">Datu aizsardzība ir ļoti svarīga NewPipe projektam. Tāpēc lietotne neapkopo datus bez jūsu piekrišanas.\nNewPipe konfidencialitātes politika sīki izskaidro, kādi dati tiek nosūtīti un uzglabāti, kad nosūtiet avārijas ziņojumu.</string>
     <string name="privacy_policy_title">NewPipe Privātuna Politika</string>
     <string name="website_encouragement">Apmeklēt NewPipe mājaslapu, lai iegūtu vairāk informācijas un ziņu.</string>
     <string name="website_title">Mājaslapa</string>
     <string name="give_back">Dot atpakaļ</string>
-    <string name="donation_encouragement">NewPipe izstrādā brīvprātīgie, kas pavada savu brīvo laiku, sniedzot vislabāko lietotāju pieredzi. Dodiet palīdzību izstrādātājiem, kuri padara Tubular vēl lābāku.</string>
+    <string name="donation_encouragement">NewPipe izstrādā brīvprātīgie, kas pavada savu brīvo laiku, sniedzot vislabāko lietotāju pieredzi. Dodiet palīdzību izstrādātājiem, kuri padara Q-Tube vēl lābāku.</string>
     <string name="donation_title">Ziedot</string>
     <string name="view_on_github">Apskatīt GitHub</string>
     <string name="contribution_encouragement">Vienalga, kādas idejas Jums ir; Tulkojuma, dizaina izmaiņu, koda tīrīšanas vai reāli smagas kodu izmaiņas - palīdzība vienmēr ir laipni gaidīta. Jo vairāk tiek darīts, jo labāks tas kļūst!</string>
@@ -69,7 +69,7 @@
     <string name="tab_licenses">Licences</string>
     <string name="tab_about">Par un BUJ</string>
     <string name="title_licenses">Trešo pušu licences</string>
-    <string name="title_activity_about">Par Tubular</string>
+    <string name="title_activity_about">Par Q-Tube</string>
     <string name="charset_most_special_characters">Lielākā daļa īpašo rakstzīmju</string>
     <string name="charset_letters_and_digits">Burti un cipari</string>
     <string name="settings_file_replacement_character_title">Aizvietošanas rakstzīme</string>
@@ -88,7 +88,7 @@
     <string name="msg_wait">Lūdzu uzgaidiet…</string>
     <string name="msg_calculating_hash">Aprēķina</string>
     <string name="msg_running_detail">Nospiediet priekš detaļām</string>
-    <string name="msg_running">Tubular lejupielādē</string>
+    <string name="msg_running">Q-Tube lejupielādē</string>
     <string name="msg_error">Kļūda</string>
     <string name="msg_threads">Procesi</string>
     <string name="msg_name">Faila nosaukums</string>
@@ -205,7 +205,7 @@
     <string name="delete_view_history_alert">Izdzēst visu skatīšanās vēsturi\?</string>
     <string name="clear_views_history_summary">Izdzēš atskaņoto videoklipu un atskaņošanas pozīciju vēsturi</string>
     <string name="clear_views_history_title">Notīrīt skatīšanās vēsturi</string>
-    <string name="clear_cookie_summary">Notīrīt sīkfailus , kurus Tubular saglabā, kad jūs atrisinat reCAPTCHA</string>
+    <string name="clear_cookie_summary">Notīrīt sīkfailus , kurus Q-Tube saglabā, kad jūs atrisinat reCAPTCHA</string>
     <string name="export_data_summary">Eksportēt vēsturi, abonementus, atskaņošanas sarakstus un iestatījumus</string>
     <string name="import_data_summary">Aizstās jūsu pašreizējo vēsturi, abonementus, atskaņošanas sarakstus un (pēc izvēles) iestatījumus</string>
     <string name="recaptcha_cookies_cleared">reCAPTCHA sīkfaili tika izdzēsti</string>
@@ -216,10 +216,10 @@
     <string name="switch_to_popup">Pārslēgt uz Popup</string>
     <string name="switch_to_background">Pārslēgt uz Fonu</string>
     <string name="unknown_content">[Nezināms]</string>
-    <string name="app_update_notification_channel_description">Paziņojumi par jaunām Tubular versijām</string>
+    <string name="app_update_notification_channel_description">Paziņojumi par jaunām Q-Tube versijām</string>
     <string name="app_update_notification_channel_name">Aplikācijas atjauninājuma paziņojums</string>
-    <string name="notification_channel_description">Paziņojumi priekš Tubular atskaņotāja</string>
-    <string name="notification_channel_name">Tubular paziņojums</string>
+    <string name="notification_channel_description">Paziņojumi priekš Q-Tube atskaņotāja</string>
+    <string name="notification_channel_name">Q-Tube paziņojums</string>
     <string name="file">Fails</string>
     <string name="just_once">Tikai Vienreiz</string>
     <string name="always">Vienmēr</string>
@@ -277,10 +277,10 @@
     <string name="video_detail_by">No %s</string>
     <string name="channel_created_by">Izveidoja %s</string>
     <string name="detail_sub_channel_thumbnail_view_description">Kanāla avatāra attēls</string>
-    <string name="content_not_supported">Tubular šo saturu vēl neatbalsta.
+    <string name="content_not_supported">Q-Tube šo saturu vēl neatbalsta.
 \n
 \nCerams, ka to atbalstīs nākamajā versijā.</string>
-    <string name="feed_use_dedicated_fetch_method_help_text">Vai jūs domājat, ka plūsmas atjaunināšana ir pārāk lēna? Ja tā, mēģiniet iespējot ātro atjaunināšanu (to var mainīt iestatījumos vai nospiežot pogu zemāk). \n \nTubular piedāvā divas plūsmas atjaunināšanas stratēģijas: \n• Notiek visa abonēšanas kanāla iegūšana, kas ir lēna, bet pabeigta. \n• izmantojot īpašu servisu, kas ir ātrs, bet parasti nav pilnīgs. \n \nAtšķirība starp abiem ir tā, ka ātrajā parasti trūkst informācijas, piemēram, video ilgums vai veids (nevar atšķirt tiešraides video no parastajiem), un tas var atgriezt mazāk vienumu. \n \nYouTube ir pakalpojuma piemērs, kas piedāvā šo ātro metodi ar savu RSS plūsmu. \n \nTātad izvēle sakrīt ar vēlamo: ātrums vai precīza informācija.</string>
+    <string name="feed_use_dedicated_fetch_method_help_text">Vai jūs domājat, ka plūsmas atjaunināšana ir pārāk lēna? Ja tā, mēģiniet iespējot ātro atjaunināšanu (to var mainīt iestatījumos vai nospiežot pogu zemāk). \n \nQ-Tube piedāvā divas plūsmas atjaunināšanas stratēģijas: \n• Notiek visa abonēšanas kanāla iegūšana, kas ir lēna, bet pabeigta. \n• izmantojot īpašu servisu, kas ir ātrs, bet parasti nav pilnīgs. \n \nAtšķirība starp abiem ir tā, ka ātrajā parasti trūkst informācijas, piemēram, video ilgums vai veids (nevar atšķirt tiešraides video no parastajiem), un tas var atgriezt mazāk vienumu. \n \nYouTube ir pakalpojuma piemērs, kas piedāvā šo ātro metodi ar savu RSS plūsmu. \n \nTātad izvēle sakrīt ar vēlamo: ātrums vai precīza informācija.</string>
     <string name="feed_use_dedicated_fetch_method_disable_button">Izslēgt ātro režīmu</string>
     <string name="feed_use_dedicated_fetch_method_enable_button">Ieslēgt ātro režīmu</string>
     <string name="feed_use_dedicated_fetch_method_summary">Pieejams dažos pakalpojumos, tas parasti ir daudz ātrāk, taču var atgriezt ierobežotu daudzumu informācijas un bieži arī nepilnīgu informāciju (piemēram, nav video ilguma, vienuma veida, nav tiešraides statusa)</string>
@@ -356,7 +356,7 @@
     <string name="error_timeout">Savienojums pārtraukts</string>
     <string name="error_progress_lost">Progress zaudēts, jo fails tika izdzēsts</string>
     <string name="error_insufficient_storage_left">Ierīcē nav vietas</string>
-    <string name="error_postprocessing_stopped">Strādājot ar failu, Tubular tika aizvērts</string>
+    <string name="error_postprocessing_stopped">Strādājot ar failu, Q-Tube tika aizvērts</string>
     <string name="error_postprocessing_failed">Pēcapstrāde neizdevās</string>
     <string name="error_http_not_found">Nav atrasts</string>
     <string name="error_http_unsupported_range">Serveris nepieņem vairāku procesu lejupielādes, mēģiniet vēlreiz ar @ string / msg_threads = 1</string>
@@ -420,7 +420,7 @@
     <string name="paused">Pausēts</string>
     <string name="missions_header_pending">Gaida</string>
     <string name="missions_header_finished">Pabeigts</string>
-    <string name="app_update_available_notification_title">Ir pieejams Tubular atjauninājums!</string>
+    <string name="app_update_available_notification_title">Ir pieejams Q-Tube atjauninājums!</string>
     <string name="auto">Automātiski</string>
     <string name="grid">Tīkls</string>
     <string name="list">Saraksts</string>
@@ -435,7 +435,7 @@
     <string name="limit_data_usage_none_description">Nav ierobežojuma</string>
     <string name="decline">Nepiekrist</string>
     <string name="accept">Piekrist</string>
-    <string name="start_accept_privacy_policy">Lai ievērotu Eiropas Vispārīgo datu aizsardzības regulu (GDPR), mēs vēršam jūsu uzmanību Tubular konfidencialitātes politikai. Lūdzu, rūpīgi izlasiet to.\nJums tā ir jāpieņem, lai nosūtītu mums kļūdas ziņojumu.</string>
+    <string name="start_accept_privacy_policy">Lai ievērotu Eiropas Vispārīgo datu aizsardzības regulu (GDPR), mēs vēršam jūsu uzmanību Q-Tube konfidencialitātes politikai. Lūdzu, rūpīgi izlasiet to.\nJums tā ir jāpieņem, lai nosūtītu mums kļūdas ziņojumu.</string>
     <string name="playback_reset">Atiestatīt</string>
     <string name="playback_pitch">Tonis</string>
     <string name="playback_tempo">Temps</string>
@@ -569,16 +569,16 @@
     <string name="night_theme_summary">Izvēlieties savu iecienītāko nakts motīvu - %s</string>
     <string name="auto_device_theme_title">Automātiski (ierīces motīvs)</string>
     <string name="radio">Radio</string>
-    <string name="paid_content">Šis saturs ir pieejams tikai lietotājiem, kuri ir samaksājuši, tāpēc to nevar straumēt vai lejupielādēt ar Tubular.</string>
-    <string name="youtube_music_premium_content">Šis videoklips ir pieejams tikai YouTube Mūzikas Prēmijas dalībniekiem, tāpēc to nevar straumēt vai lejupielādēt ar Tubular.</string>
-    <string name="private_content">Šis saturs ir privāts, tāpēc Tubular to nevar straumēt vai lejupielādēt.</string>
-    <string name="soundcloud_go_plus_content">Šis ir SoundCloud Go+ audio, vismaz jūsu valstī, tāpēc to nevar straumēt vai lejupielādēt ar Tubular.</string>
+    <string name="paid_content">Šis saturs ir pieejams tikai lietotājiem, kuri ir samaksājuši, tāpēc to nevar straumēt vai lejupielādēt ar Q-Tube.</string>
+    <string name="youtube_music_premium_content">Šis videoklips ir pieejams tikai YouTube Mūzikas Prēmijas dalībniekiem, tāpēc to nevar straumēt vai lejupielādēt ar Q-Tube.</string>
+    <string name="private_content">Šis saturs ir privāts, tāpēc Q-Tube to nevar straumēt vai lejupielādēt.</string>
+    <string name="soundcloud_go_plus_content">Šis ir SoundCloud Go+ audio, vismaz jūsu valstī, tāpēc to nevar straumēt vai lejupielādēt ar Q-Tube.</string>
     <string name="georestricted_content">Šis saturs nav pieejams jūsu valstī.</string>
     <string name="crash_the_app">Avarēt aplikāciju</string>
     <string name="show_channel_details">Rādīt kanāla informāciju</string>
     <string name="recaptcha_solve">Atrisināt</string>
     <string name="restricted_video_no_stream">Šis video ir ierobežots ar vecumu.
-\nŅemot vērā jauno YouTube politiku ar vecuma ierobežotiem videoklipiem, Tubular nevar piekļūt šim videoklipam.</string>
+\nŅemot vērā jauno YouTube politiku ar vecuma ierobežotiem videoklipiem, Q-Tube nevar piekļūt šim videoklipam.</string>
     <string name="night_theme_title">Nakts režīma motīvs</string>
     <string name="off">Izslēgts</string>
     <string name="on">Ieslēgts</string>
@@ -612,7 +612,7 @@
     <string name="downloads_storage_use_saf_summary_api_29">Sākot ar Android 10, tikai“Krātuves Piekļuves Sistēma” ir atbalstīta</string>
     <string name="feed_load_error_account_info">Nevarēja ielādēt straumi priekš \'%s\'.</string>
     <string name="feed_load_error">Kļūda lādējot plūsmu</string>
-    <string name="feed_load_error_terminated">Autora konts tika slēgts.\nTubular turpmāk vairs nevarēs ielādēt šī kanāla plūsmas saturu.\nVai tiešām atteikties no šī kanāla abonēšanas?</string>
+    <string name="feed_load_error_terminated">Autora konts tika slēgts.\nQ-Tube turpmāk vairs nevarēs ielādēt šī kanāla plūsmas saturu.\nVai tiešām atteikties no šī kanāla abonēšanas?</string>
     <string name="feed_load_error_fast_unknown">Ātrās straumes režīms nesniedz vairāk informācijas par šo.</string>
     <string name="description_select_disable">Izslēgt teksta atlasīšanu video aprakstā</string>
     <string name="metadata_privacy_internal">Iekšeji</string>
@@ -653,7 +653,7 @@
     <string name="error_report_channel_description">Paziņojumi, lai ziņotu par kļūdām</string>
     <string name="error_report_channel_name">Kļūdas ziņojuma paziņojums</string>
     <string name="progressive_load_interval_title">Atskaņošanas ielādes intervāla lielums</string>
-    <string name="error_report_notification_title">Tubular radās kļūdu, pieskarieties, lai ziņotu</string>
+    <string name="error_report_notification_title">Q-Tube radās kļūdu, pieskarieties, lai ziņotu</string>
     <string name="left_gesture_control_title">Kreisās puses žesta darbība</string>
     <string name="msg_failed_to_copy">Neizdevās kopēt starpliktuvē</string>
     <string name="unset_playlist_thumbnail">Noņemt pastāvīgo sīktēlu</string>
@@ -665,7 +665,7 @@
     <string name="leak_canary_not_available">LeakCanary nav pieejams</string>
     <string name="create_error_notification">Izveidot kļūdas paziņojumu</string>
     <string name="any_network">Jebkurš tīkls</string>
-    <string name="app_update_unavailable_toast">Jums ir jaunākā Tubular versija</string>
+    <string name="app_update_unavailable_toast">Jums ir jaunākā Q-Tube versija</string>
     <string name="ignore_hardware_media_buttons_summary">Noder, piemēram, kad lietojiet austiņas ar bojātām pogām</string>
     <string name="prefer_descriptive_audio_summary">Atskaņos skaņas celiņu ar audio aprakstiem vājredzīgajiem, ja tāds ir pieejams</string>
     <string name="ignore_hardware_media_buttons_title">Ignorēt pieslēgtās ierīces multimēdiju pogas</string>

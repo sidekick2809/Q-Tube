@@ -40,7 +40,7 @@ configure<ApplicationExtension> {
 
     defaultConfig {
         applicationId = "org.polymorphicshade.tubular"
-        resValue("string", "app_name", "Tubular")
+        resValue("string", "app_name", "Q-Tube")
         minSdk = 21
         targetSdk = 35
 
@@ -66,17 +66,20 @@ configure<ApplicationExtension> {
             if (normalizedWorkingBranch.isEmpty() || workingBranch in defaultBranches) {
                 // default values when branch name could not be determined or is master or dev
                 applicationIdSuffix = ".debug"
-                resValue("string", "app_name", "Tubular Debug")
+                resValue("string", "app_name", "Q-Tube Debug")
             } else {
                 applicationIdSuffix = ".debug.$normalizedWorkingBranch"
-                resValue("string", "app_name", "Tubular $workingBranch")
+                resValue("string", "app_name", "Q-Tube $workingBranch")
             }
         }
 
         release {
+            // Debug imzasını kullanması için eklenen satır:
+            signingConfig = signingConfigs.getByName("debug")
+
             System.getProperty("packageSuffix")?.let { suffix ->
                 applicationIdSuffix = suffix
-                resValue("string", "app_name", "Tubular $suffix")
+                resValue("string", "app_name", "Q-Tube")
             }
             isMinifyEnabled = true
             isShrinkResources = true
